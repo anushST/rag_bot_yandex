@@ -1,0 +1,13 @@
+answer	What is a prism-saber and who uses it?
+answer	Explain slip-core travel in simple terms.
+answer	What is the Order of the Aether?
+answer	What is the Obsidian Imperium?
+answer	What was Directive 73 and what did it trigger?
+answer	What is LumaNet used for?
+answer	Who are replicant troopers?
+
+no_answer	What is the Void Spindle?
+no_answer	Who is Varr Dexar?
+no_answer	Explain the Lumen Tide.
+no_answer	Ты видел что-то про swordfish в документации?
+no_answer	What is the capital of France?

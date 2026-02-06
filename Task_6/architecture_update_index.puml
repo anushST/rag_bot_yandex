@@ -1,0 +1,23 @@
+@startuml
+title Daily KB Update Pipeline (Task 6)
+
+actor "Cron (06:00 daily)" as cron
+
+folder "docs/ (source)" as src
+component "update_index.py" as job
+folder "chunks (in-memory)" as chunks
+component "Embeddings\n(all-MiniLM-L6-v2)" as emb
+database "FAISS index\nvector_store/" as faiss
+folder "state/\nindex_state.json" as state
+file "logs/\nindex_update.jsonl" as logs
+
+cron --> job : запуск по расписанию
+src --> job : scan (hash)\nnew/changed/removed
+job --> state : read previous state
+job --> state : write new state
+job --> chunks : split into chunks
+chunks --> emb : encode vectors
+emb --> faiss : rebuild & save
+job --> logs : append JSONL record\n(start/end, counts, errors)
+
+@enduml
