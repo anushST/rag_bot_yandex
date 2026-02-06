@@ -1,0 +1,32 @@
+@startuml
+title Task 7 - RAG coverage evaluation (golden set)
+
+actor Tester as T
+participant "test_rag_bot.py" as E
+database "FAISS (vector_store/)" as V
+participant "Post-filter\n(injection scan)" as F
+participant "Ollama\n(kimi-k2.5:cloud)" as L
+file "logs/task7_logs.jsonl" as LOG
+
+T -> E : run golden set
+loop for each question
+  E -> V : similarity_search_with_score(q, k)
+  V --> E : chunks + scores
+  E -> F : drop malicious chunks
+  F --> E : kept chunks / dropped
+  alt weak retrieval or no chunks
+    E -> E : answer = "Я не знаю"
+  else strong retrieval
+    E -> L : /api/chat (CONTEXT + rules)
+    alt generation failure / empty content
+      L --> E : empty
+      E -> E : answer = "Я не знаю"
+    else ok
+      L --> E : grounded answer + citations
+    end
+  end
+  E -> LOG : append JSONL row\n(q, ts, found, sources, len, success)
+end
+E --> T : summary (ok/fail)
+
+@enduml
