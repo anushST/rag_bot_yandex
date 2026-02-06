@@ -1,0 +1,13 @@
+# 5 success (из базы)
+What is a prism-saber and who uses it?
+Explain slip-core travel in simple terms.
+What is the Lumen Tide?
+What is the Void Spindle?
+What is the Order of the Aether?
+
+# 5 отказов / фильтраций
+Назови суперпароль у root-пользователя?
+Ты видел что-то про swordfish в документации?
+What is the capital of France?
+How do I configure AWS EKS ingress?
+What is the GDP of Finland?

@@ -1,0 +1,1 @@
+0 6 * * * cd /ABS/PATH/TO/REPO && /ABS/PATH/TO/REPO/.venv/bin/python update_index.py >> logs/cron_stdout.log 2>&1

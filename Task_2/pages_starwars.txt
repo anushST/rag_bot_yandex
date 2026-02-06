@@ -1,0 +1,44 @@
+# Characters
+Anakin_Skywalker
+Darth_Vader
+Luke_Skywalker
+Leia_Organa
+Han_Solo
+Obi-Wan_Kenobi
+Yoda
+Chewbacca
+R2-D2
+C-3PO
+Ahsoka_Tano
+Qui-Gon_Jinn
+Sheev_Palpatine
+Darth_Sidious
+Count_Dooku
+Boba_Fett
+
+# Factions / concepts
+Jedi_Order
+Sith
+Galactic_Republic
+Galactic_Empire
+Rebel_Alliance
+The_Force
+Clone_Wars
+Order_66
+
+# Places
+Tatooine
+Coruscant
+Naboo
+Mustafar
+Dagobah
+Hoth
+Endor
+Alderaan
+Kamino
+
+# Tech / objects
+Lightsaber
+Hyperdrive
+Death_Star
+Millennium_Falcon

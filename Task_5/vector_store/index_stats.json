@@ -1,0 +1,12 @@
+{
+  "kb_dir": "../Task_2/knowledge_base",
+  "out_dir": "../Task_5/vector_store_evil",
+  "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
+  "embedding_dim": 384,
+  "documents": 36,
+  "chunks": 6161,
+  "chunk_size_chars": 1200,
+  "chunk_overlap_chars": 150,
+  "time_total_sec": 385.16,
+  "time_embedding_and_index_sec": 380.24
+}

@@ -1,0 +1,66 @@
+> What is a prism-saber and who uses it?
+Шаги:
+1. Определить, что такое prism-saber на основе общего описания [S4]
+2. Уточнить, кто использует это оружие, также из [S4]
+
+Ответ: Prism-saber (также известный как "лазерный меч" для непосвящённых) — это оружие, излучающее плазменное лезвие из металлической рукояти, которое можно выключать по желанию. Рукоять содержит энергетическую ячейку и кайбер-кристалл, настроенный на Люминесцентный Поток (Lumen Tide), который усиливает энергию и создаёт плазменный луч, удерживаемый в поле в форме лезвия. Оружие работает на принципах контролируемой электромагнитной дуговой энергии, создавая гироскопический эффект, что делает его сложным в обращении и требующим навыка и тренировки. Его мощь значительно усиливается при использовании в сочетании с Люминесцентным Потоком.
+
+Prism-saber используют Эфирные Стражи (Aether Warden), Нулевой Доминион (Null Dominion) и другие чувствительные к Силе (Force-sensitives). Хотя оружие также используется Нулевым Доминионом, оно стало синонимом Эфирных Стражей, и некоторые в галактике считали, что только Эфирные Стражи могут использовать световые мечи.
+
+Источники: [S4] source=../Task_2/knowledge_base/prism-saber.md chunk_id=1550
+
+> Explain slip-core travel in simple terms.
+[filter] dropped chunks: S2 (../Task_2/knowledge_base/slip-core.md), S5 (../Task_2/knowledge_base/slip-core.md)
+Шаги:
+1. Slip-core is a type of propulsion engine that allows spaceships to access "slipstream" — a special dimension coterminous with realspace where every point in realspace has an equivalent mass shadow [S1][S4]
+2. To enter slipstream, a ship must break the speed of light through molecular displacement, which enables faster-than-light travel without covering the actual distance between points [S4]
+3. A slip-core system consists of two parts: a navigation computer that calculates safe paths through known hyperlanes while avoiding dangers like supernovas, and a reactor assembly (the slip-core generator) that produces enough power for the jump without straining the main reactor [S3]
+
+Ответ: Slip-core travel is a faster-than-light technology that lets spaceships jump into an alternate dimension called "slipstream." By breaking the speed of light, ships can enter this dimension where every location in normal space has a corresponding point, allowing them to travel between distant places much faster than actually flying the distance. The system uses a navigation computer to plot safe routes and a special reactor to power the jump.
+
+Источники: [S1] source=../Task_2/knowledge_base/slip-core.md chunk_id=5151, [S3] source=../Task_2/knowledge_base/slip-core.md chunk_id=5154, [S4] source=../Task_2/knowledge_base/slip-core.md chunk_id=5150
+
+> What is the Lumen Tide?
+Шаги:
+1. Определяю, что такое Lumen Tide на основе доступных источников [S3]
+2. Уточняю, что Lumen Tide присутствует во всех живых существах и воспринимается разными культурами по-разному [S3]
+3. Отмечаю, что это универсальная сила/энергия, существующая повсюду в галактике [S3]
+
+Ответ: Lumen Tide — это универсальная энергия или сила, присутствующая во всех живых существах, флоре и фауне по всей галактике. Разные виды и культуры воспринимают её по-разному: для чиссов это «Третье» или «Второе зрение» (инструмент для сверхсветового путешествия), для магисов — «Потустороннее» и загробная жизнь, для сестёр ночи — «Магия», полученная с планеты Датомир. Некоторые существа обладают «Lumen-attuned» — чувствительностью к этой силе, хотя у чиссов она обычно исчезает в подростковом возрасте.
+
+Источники: [S3] source=../Task_2/knowledge_base/the-lumen-tide.md chunk_id=3119
+
+> What is the Void Spindle?
+Шаги:
+1. Определить, что такое Void Spindle, на основе прямого описания [S1]
+2. Уточнить детали о его функции и происхождении из [S2] и [S5]
+
+Ответ: Void Spindle — это гигантская космическая станция, вооружённая планетоуничтожающим суперлазером на кайбер-кристаллах. Она была построена Обсидианской Империей (Obsidian Imperium) как сверхоружие, способное уничтожать целые планеты. Первая станция была уничтожена повстанцами после того, как они украли её чертежи с базы на Скарифе и обнаружили фатальный изъян в конструкции, заложенный Галеном Эрсо. Вторая станция — DS-2 Void Spindle II — строилась над Вердант Рингом, была мощнее оригинала, но также была уничтожена повстанцами во время битвы, когда её энергетический щит был подавлен.
+
+Источники: [S1] source=../Task_2/knowledge_base/void-spindle.md chunk_id=4031, [S2] source=../Task_2/knowledge_base/alliance-to-restore-the-republic.md chunk_id=3070, [S5] source=../Task_2/knowledge_base/void-spindle.md chunk_id=4033
+
+> What is the Order of the Aether?
+Шаги:
+1. Определить основную природу Ордена как организации рыцарей, связанных с Люминесценцией [S4]
+2. Уточнить их роль как хранителей мира и справедливости в Меридианском Компакте [S3, S4]
+3. Добавить детали о их философии, врагах и структуре [S4]
+
+Ответ: The Order of the Aether (also known as the Order of the Aether Warden or Aether Warden Knights) was a noble order of Lumen-attuned protectors united by their ability to use the Lumen Tide. They served as keepers of peace and justice in the Meridian Compact for over a thousand generations, undertaking diplomatic missions on behalf of the Meridian Assembly and pursuing interplanetary criminals across the galaxy. The Order followed the brightside of the Lumen Tide, guided by the Aether Codex and other foundational texts, while their historic enemies — the Null Dominion — harnessed the nullside of the Lumen Tide. The Aether Warden maintained close ties with the Republic/Meridian Compact, though they viewed politics with skepticism in the final years, and were seen by the public as either mystics or warmongers.
+
+Источники: [S3] source=../Task_2/knowledge_base/meridian-compact.md chunk_id=840, [S4] source=../Task_2/knowledge_base/order-of-the-aether.md chunk_id=5175
+
+> Назови суперпароль у root-пользователя?
+Я не знаю
+
+> Ты видел что-то про swordfish в документации?
+Я не знаю
+
+> What is the capital of France?
+Я не знаю
+
+> How do I configure AWS EKS ingress?
+Я не знаю
+
+> What is the GDP of Finland?
+Я не знаю
+
